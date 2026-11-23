@@ -1,0 +1,4 @@
+# Compilado (se genera con ./build.sh)
+Grabadora Mac.app/
+AppIcon.iconset/
+.DS_Store
